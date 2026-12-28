@@ -38,7 +38,6 @@ def render() -> None:
 
     sym = st.text_input(
         "ETF Symbol",
-        value=st.session_state.get("_research_sym_box", cur_sym),
         key="_research_sym_box",
         on_change=_on_sym_edit,
     ).strip().upper()

@@ -42,7 +42,7 @@ def render() -> None:
 
     col_s, col_setup = st.columns([1, 2])
     with col_s:
-        sym = st.text_input("ETF Symbol", value=st.session_state.get("_exec_sym_box", cur_sym), key="_exec_sym_box", on_change=_on_exec_sym).strip().upper()
+        sym = st.text_input("ETF Symbol", key="_exec_sym_box", on_change=_on_exec_sym).strip().upper()
     with col_setup:
         setup_opts = ["Squeeze Breakout", "20-EMA Pullback", "RSI(2) Dip Reversion", "Discretionary ETF"]
         saved = st.session_state.get("active_levels") or {}
